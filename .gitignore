@@ -1,0 +1,10 @@
+# 민감정보 - 로컬에만 보관, 커밋 금지
+secrets.h
+
+# Arduino IDE 빌드 산출물 (보통 별도 폴더로 생성됨)
+build/
+*.hex
+
+# OS 임시파일
+.DS_Store
+Thumbs.db
